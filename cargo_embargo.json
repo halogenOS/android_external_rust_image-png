@@ -1,0 +1,20 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "apex_available": [
+    "//apex_available:platform"
+  ],
+  "module_name_overrides": {
+    "external_rust_crates_png_license": "external_rust_crates_png-0.18_license",
+    "libminiz_oxide": "libminiz_oxide_0_8",
+    "libpng": "libpng_0_18"
+  },
+  "package": {
+    "png": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  }
+}
